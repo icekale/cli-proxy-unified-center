@@ -38,6 +38,8 @@ This repository packages the two projects into one deployable web application:
 
 ## Quick Start
 
+> Requirement: the cleaner backend needs **Python 3.10+**. If your default `python3` is 3.9, use `python3.11` or `python3.12` instead.
+
 ### 1. Install frontend dependencies
 
 ```bash
