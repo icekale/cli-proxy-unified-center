@@ -1867,7 +1867,10 @@ def run_web_mode(host, port, no_browser, ns):
                     self.send_header(str(k), str(v))
             self.end_headers()
             if data:
-                self.wfile.write(data)
+                try:
+                    self.wfile.write(data)
+                except (BrokenPipeError, ConnectionResetError):
+                    return
 
         def _send_file(self, file_path):
             try:
